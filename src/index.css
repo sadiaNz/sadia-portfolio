@@ -1,0 +1,25 @@
+/* ===========================================================
+   Tailwind CSS Entry File
+
+   This file loads Tailwind into our project.
+
+   Think of it like plugging electricity into a new house.
+   Without these lines, Tailwind is installed but won't work.
+   =========================================================== */
+
+   @import "tailwindcss";
+
+   /* -----------------------------------------------------------
+      Global styles
+   
+      These apply to the entire website unless overridden.
+      ----------------------------------------------------------- */
+   
+   html {
+     scroll-behavior: smooth; /* Smooth scrolling when clicking menu links */
+   }
+   
+   body {
+     margin: 0; /* Remove the browser's default spacing */
+     font-family: Inter, system-ui, sans-serif; /* Clean modern font */
+   }
